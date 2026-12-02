@@ -1,5 +1,4 @@
-Sales Data Analysis | Python, SQL \& Power BI
-
+# Sales Data Analysis | Python, SQL & Power BI
 
 
 An end-to-end Data Analyst portfolio project demonstrating data cleaning, exploratory data analysis, SQL querying, and interactive dashboard development.
